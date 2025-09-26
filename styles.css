@@ -1,0 +1,40 @@
+body { 
+    background: black;
+    color: white;
+}
+
+   header{
+    font-size:50px;
+    border-bottom: solid 4px red ;
+    padding: 20px;
+    text-aling: center;
+    background: pink;
+    color: red;
+   }
+
+
+
+
+
+
+
+{
+     height; 200px;
+  }
+
+   .chamada{
+    background-color:blueviolet(68,68,68);
+    padding-top: 45px;
+    padding-bottom: 45px;
+    display: flex;
+    justify-content: center;
+   }
+
+   .chamada-texto{
+    max-width:30%;
+    margin-right: 5%;
+   }
+
+   img{
+    height: 200px;
+   }
